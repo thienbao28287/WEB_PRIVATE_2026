@@ -61,7 +61,7 @@ Sửa Markdown trên máy chỉ cập nhật bản local. Bản online thay đ�
 | 5 | Flexbox, Position, Grid, Responsive Design | Chưa có | Chưa có |
 | 6 | Kiểm tra HTML/CSS | — | — |
 | 7 | JavaScript: biến, kiểu dữ liệu, toán tử, rẽ nhánh, vòng lặp | Chưa có | Chưa có |
-| 8 | Function, phạm vi biến và hoisting cơ bản | Chưa có | Chưa có |
+| 8 | JavaScript cơ bản: biến, kiểu dữ liệu, toán tử, rẽ nhánh và vòng lặp | [Lý thuyết](Lesson8/theory.md) | Chưa có |
 | 9 | Array, Object và các phương thức xử lý dữ liệu | Chưa có | Chưa có |
 | 10 | Destructuring, Spread/Rest, DOM và Event | Chưa có | Chưa có |
 | 11 | Thực hành | — | Chưa có |
