@@ -1,4 +1,4 @@
-# BTVN Tuần 8
+# BTVN Tuần 7
 
 > Ghi chú: Hiển thị kết quả của các câu hỏi bằng `console.log()`.
 
