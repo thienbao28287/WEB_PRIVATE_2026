@@ -62,7 +62,7 @@ Sửa Markdown trên máy chỉ cập nhật bản local. Bản online thay đ�
 | 6 | Ôn tập kết thúc học phần | — | — |
 | 7 | JavaScript cơ bản: biến, kiểu dữ liệu, toán tử, rẽ nhánh và vòng lặp | [Lý thuyết](Lesson7/theory.md) | [Bài tập](Lesson7/homework.md) |
 | 8 | Function, phạm vi biến và hoisting cơ bản | [Lý thuyết](Lesson8/theory.md) | [Bài tập](Lesson8/homework.md) |
-| 9 | Date, Object và các phương thức Array | [Lý thuyết](Lesson9/theory.md) | Chưa có |
+| 9 | Date, Object và các phương thức Array | [Lý thuyết](Lesson9/theory.md) | [Bài tập](Lesson9/homework.md) |
 | 10 | Chưa cập nhật | Chưa có | Chưa có |
 | 11 | Thực hành | — | Chưa có |
 | 12 | Callback, Promise, async/await, Fetch API | Chưa có | Chưa có |
